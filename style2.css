@@ -1,0 +1,75 @@
+
+body{
+    margin:0;
+    background:#d8cf33;
+    font-family:Georgia, serif;
+}
+
+h1{
+    text-align:center;
+    margin-top:40px;
+    font-size:50px;
+}
+
+.container{
+    width:500px;
+    margin:20px auto;
+}
+
+.row{
+    display:flex;
+    align-items:center;
+    margin:12px 0;
+}
+
+.row span{
+    width:30px;
+    font-size:22px;
+}
+
+.box{
+    width:90px;
+    height:90px;
+    background:#2a9d8f;
+}
+
+/* Hover Effects */
+
+.box1:hover{
+    transform:translateX(100px);
+}
+
+.box2:hover{
+    transform:translateY(40px);
+}
+
+.box3:hover{
+    transform:rotate(45deg);
+}
+
+.box4:hover{
+    transform:scale(1.3);
+}
+
+.box5:hover{
+    transform:skewX(20deg);
+}
+
+.box6:hover{
+    transform:skewY(20deg);
+}
+
+.box{
+    transition:1s;
+}
+
+.buttons{
+    margin-top:20px;
+}
+
+.buttons a{
+    text-decoration:none;
+    color:black;
+    font-size:20px;
+    font-weight:bold;
+}

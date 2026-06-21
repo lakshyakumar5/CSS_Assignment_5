@@ -1,0 +1,75 @@
+body{
+    background: #f1df23;
+    text-align: center;
+}
+
+.row{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    margin:40px;
+    align-items:center;
+}
+
+.box{
+    width:100px;
+    height:100px;
+}
+
+/* 1 */
+.skewx{
+    background:#1f5f5b;
+    animation: skewx 2s infinite alternate;
+}
+
+@keyframes skewx{
+    from{transform:skewX(20deg);}
+    to{transform:skewX(-20deg);}
+}
+
+/* 2 */
+.skewy{
+    background:#2c3e50;
+    animation: skewy 2s infinite alternate;
+}
+
+@keyframes skewy{
+    from{transform:skewY(20deg);}
+    to{transform:skewY(-20deg);}
+}
+
+/* 3 */
+.rotate{
+    background:#6ee7f7;
+    animation: rotatebox 2s infinite alternate;
+}
+
+@keyframes rotatebox{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(45deg);}
+}
+
+/* 4 */
+.white{
+    background:white;
+}
+
+.red{
+    background:#b22222;
+    animation: stretch 2s infinite alternate;
+}
+
+@keyframes stretch{
+    from{transform:scaleY(1);}
+    to{transform:scaleY(1.3);}
+}
+
+.green{
+    background:green;
+    animation: spin 2s infinite alternate;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(30deg);}
+}
